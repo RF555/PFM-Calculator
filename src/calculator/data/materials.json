@@ -9,12 +9,28 @@
       },
       "grades": [
         {
+          "id": "steel.1-1730",
+          "name": {
+            "he": "1.1730",
+            "en": "1.1730"
+          },
+          "density": 7850
+        },
+        {
+          "id": "steel.1-2080",
+          "name": {
+            "he": "1.2080",
+            "en": "1.2080"
+          },
+          "density": 7700
+        },
+        {
           "id": "steel.1-2083",
           "name": {
             "he": "1.2083",
             "en": "1.2083"
           },
-          "density": 7700
+          "density": 7800
         },
         {
           "id": "steel.1-2085",
@@ -22,7 +38,7 @@
             "he": "1.2085",
             "en": "1.2085"
           },
-          "density": 7700
+          "density": 7650
         },
         {
           "id": "steel.1-2210",
@@ -30,7 +46,7 @@
             "he": "1.2210",
             "en": "1.2210"
           },
-          "density": 7830
+          "density": 7800
         },
         {
           "id": "steel.1-2311",
@@ -65,12 +81,12 @@
           "density": 7800
         },
         {
-          "id": "steel.1-2378",
+          "id": "steel.1-2367",
           "name": {
-            "he": "1.2378",
-            "en": "1.2378"
+            "he": "1.2367",
+            "en": "1.2367"
           },
-          "density": 7700
+          "density": 7830
         },
         {
           "id": "steel.1-2379",
@@ -97,12 +113,36 @@
           "density": 7850
         },
         {
+          "id": "steel.1-2550",
+          "name": {
+            "he": "1.2550",
+            "en": "1.2550"
+          },
+          "density": 8000
+        },
+        {
           "id": "steel.1-2714",
           "name": {
             "he": "1.2714",
             "en": "1.2714"
           },
+          "density": 7800
+        },
+        {
+          "id": "steel.1-2721",
+          "name": {
+            "he": "1.2721",
+            "en": "1.2721"
+          },
           "density": 7850
+        },
+        {
+          "id": "steel.1-2738",
+          "name": {
+            "he": "1.2738",
+            "en": "1.2738"
+          },
+          "density": 7800
         },
         {
           "id": "steel.1-2767",
@@ -113,12 +153,36 @@
           "density": 7850
         },
         {
+          "id": "steel.1-2842",
+          "name": {
+            "he": "1.2842",
+            "en": "1.2842"
+          },
+          "density": 7850
+        },
+        {
+          "id": "steel.1-3247",
+          "name": {
+            "he": "1.3247",
+            "en": "1.3247"
+          },
+          "density": 8000
+        },
+        {
+          "id": "steel.11smn30",
+          "name": {
+            "he": "11SMn30",
+            "en": "11SMn30"
+          },
+          "density": 7850
+        },
+        {
           "id": "steel.12l14",
           "name": {
             "he": "12L14",
             "en": "12L14"
           },
-          "density": 7870
+          "density": 7850
         },
         {
           "id": "steel.1010",
@@ -166,7 +230,7 @@
             "he": "1117",
             "en": "1117"
           },
-          "density": 7860
+          "density": 7850
         },
         {
           "id": "steel.3115",
@@ -225,6 +289,22 @@
           "density": 7850
         },
         {
+          "id": "steel.52100",
+          "name": {
+            "he": "52100",
+            "en": "52100"
+          },
+          "density": 7800
+        },
+        {
+          "id": "steel.c67",
+          "name": {
+            "he": "C67",
+            "en": "C67"
+          },
+          "density": 7850
+        },
+        {
           "id": "steel.carbon-steel-structural-a36",
           "name": {
             "he": "ASTM A36",
@@ -278,7 +358,7 @@
             "he": "1.3343 / AISI M2",
             "en": "1.3343 / AISI M2"
           },
-          "density": 8160
+          "density": 8140
         },
         {
           "id": "steel.white-cast-iron",
@@ -287,6 +367,30 @@
             "en": "White Cast Iron"
           },
           "density": 7700
+        },
+        {
+          "id": "steel.400-hb",
+          "name": {
+            "he": "400 HB",
+            "en": "400 HB"
+          },
+          "density": 7850
+        },
+        {
+          "id": "steel.500-hb",
+          "name": {
+            "he": "500 HB",
+            "en": "500 HB"
+          },
+          "density": 7850
+        },
+        {
+          "id": "steel.manganese-plate",
+          "name": {
+            "he": "פחי מנגן",
+            "en": "Manganese plate"
+          },
+          "density": 7870
         }
       ]
     },
@@ -311,7 +415,7 @@
             "he": "13-8 MO",
             "en": "13-8 MO"
           },
-          "density": 7780
+          "density": 7800
         },
         {
           "id": "stainless.15-5-ph",
@@ -367,7 +471,7 @@
             "he": "S.S. 303",
             "en": "S.S. 303"
           },
-          "density": 8000
+          "density": 7900
         },
         {
           "id": "stainless.304",
@@ -375,7 +479,7 @@
             "he": "S.S. 304",
             "en": "S.S. 304"
           },
-          "density": 8000
+          "density": 7900
         },
         {
           "id": "stainless.304l",
@@ -383,7 +487,7 @@
             "he": "S.S. 304L",
             "en": "S.S. 304L"
           },
-          "density": 8000
+          "density": 7900
         },
         {
           "id": "stainless.309",
@@ -407,7 +511,7 @@
             "he": "S.S. 316",
             "en": "S.S. 316"
           },
-          "density": 7980
+          "density": 8000
         },
         {
           "id": "stainless.316l",
@@ -415,7 +519,7 @@
             "he": "S.S. 316L",
             "en": "S.S. 316L"
           },
-          "density": 7980
+          "density": 8000
         },
         {
           "id": "stainless.317l",
@@ -455,7 +559,7 @@
             "he": "S.S. 409",
             "en": "S.S. 409"
           },
-          "density": 7800
+          "density": 7700
         },
         {
           "id": "stainless.410",
@@ -463,7 +567,7 @@
             "he": "S.S. 410",
             "en": "S.S. 410"
           },
-          "density": 7750
+          "density": 7700
         },
         {
           "id": "stainless.416",
@@ -479,7 +583,7 @@
             "he": "S.S. 420",
             "en": "S.S. 420"
           },
-          "density": 7740
+          "density": 7700
         },
         {
           "id": "stainless.430",
@@ -511,7 +615,7 @@
             "he": "S.S. 440C",
             "en": "S.S. 440C"
           },
-          "density": 7650
+          "density": 7700
         },
         {
           "id": "stainless.446",
@@ -600,7 +704,7 @@
             "he": "Al. 2024",
             "en": "Al. 2024"
           },
-          "density": 2780
+          "density": 2770
         },
         {
           "id": "aluminum.2124",
@@ -736,7 +840,7 @@
             "he": "Al. 7075",
             "en": "Al. 7075"
           },
-          "density": 2810
+          "density": 2800
         },
         {
           "id": "aluminum.7150",
@@ -776,7 +880,7 @@
             "he": "Al. C-250",
             "en": "Al. C-250"
           },
-          "density": 2750
+          "density": 2660
         },
         {
           "id": "aluminum.c210",
@@ -784,7 +888,7 @@
             "he": "Al. C210",
             "en": "Al. C210"
           },
-          "density": 2750
+          "density": 2660
         },
         {
           "id": "aluminum.cast-aluminum-380",
@@ -808,7 +912,7 @@
             "he": "Al. Certal",
             "en": "Al. Certal"
           },
-          "density": 2700
+          "density": 2760
         }
       ]
     },
@@ -970,7 +1074,7 @@
             "he": "C86300 פליז מנגן",
             "en": "C86300 Manganese Brass"
           },
-          "density": 7700
+          "density": 7830
         },
         {
           "id": "brass.cw710r-high-tensile-brass",
@@ -986,7 +1090,7 @@
             "he": "C67400 / CW713R",
             "en": "C67400 / CW713R"
           },
-          "density": 8470
+          "density": 8100
         },
         {
           "id": "brass.c69300-cw724r-lead-free-brass",
@@ -1083,7 +1187,7 @@
             "he": "C95400 Aluminum Bronze",
             "en": "C95400 Aluminum Bronze"
           },
-          "density": 7650
+          "density": 7450
         },
         {
           "id": "bronze.c95500-aluminum-bronze-high-strength",
@@ -1132,7 +1236,7 @@
             "he": "Gr.1",
             "en": "Gr.1"
           },
-          "density": 4505
+          "density": 4510
         },
         {
           "id": "titanium.gr-2",
@@ -1309,7 +1413,7 @@
             "he": "Inconel 690",
             "en": "Inconel 690"
           },
-          "density": 8300
+          "density": 8190
         },
         {
           "id": "nickel-alloys.inconel-718",
@@ -1530,7 +1634,7 @@
             "he": "זכוכית אפוקסי (G10 / FR4)",
             "en": "Epoxy Glass (G10 / FR4)"
           },
-          "density": 1850
+          "density": 1810
         },
         {
           "id": "plastic.fiberglass",
@@ -1562,7 +1666,7 @@
             "he": "PA 6 MOS2",
             "en": "PA 6 MOS2"
           },
-          "density": 1250
+          "density": 1150
         },
         {
           "id": "plastic.pa-12",
@@ -1586,7 +1690,7 @@
             "he": "PA 66 30% GF",
             "en": "PA 66 30% GF"
           },
-          "density": 1450
+          "density": 1350
         },
         {
           "id": "plastic.pa-66-mos2",
@@ -1594,7 +1698,7 @@
             "he": "PA 66 MOS2",
             "en": "PA 66 MOS2"
           },
-          "density": 1260
+          "density": 1150
         },
         {
           "id": "plastic.pbt-30-percent-gf",
@@ -1618,7 +1722,7 @@
             "he": "PC 10% GF",
             "en": "PC 10% GF"
           },
-          "density": 1290
+          "density": 1270
         },
         {
           "id": "plastic.pc-20-percent-gf",
@@ -1626,7 +1730,7 @@
             "he": "PC 20% GF",
             "en": "PC 20% GF"
           },
-          "density": 1380
+          "density": 1340
         },
         {
           "id": "plastic.pc-30-percent-gf",
@@ -1674,7 +1778,7 @@
             "he": "PEEK 30% CF",
             "en": "PEEK 30% CF"
           },
-          "density": 1440
+          "density": 1410
         },
         {
           "id": "plastic.peek-30-percent-gf",
@@ -1690,7 +1794,7 @@
             "he": "PEEK PVX",
             "en": "PEEK PVX"
           },
-          "density": 1350
+          "density": 1460
         },
         {
           "id": "plastic.peek-tf-10",
@@ -1698,7 +1802,7 @@
             "he": "PEEK TF 10",
             "en": "PEEK TF 10"
           },
-          "density": 1330
+          "density": 1350
         },
         {
           "id": "plastic.pei-ultem",
@@ -1714,7 +1818,7 @@
             "he": "PEI 10% GF",
             "en": "PEI 10% GF"
           },
-          "density": 1360
+          "density": 1340
         },
         {
           "id": "plastic.pei-20-percent-gf",
@@ -1754,7 +1858,7 @@
             "he": "PET TF",
             "en": "PET TF"
           },
-          "density": 1400
+          "density": 1430
         },
         {
           "id": "plastic.phenolic-fabric-novotex",
@@ -1770,7 +1874,7 @@
             "he": "נייר פנולי (פרטינקס)",
             "en": "Phenolic Paper (Partinex)"
           },
-          "density": 1400
+          "density": 1350
         },
         {
           "id": "plastic.pmma-acrylic",
@@ -1834,7 +1938,7 @@
             "he": "PPE",
             "en": "PPE"
           },
-          "density": 1060
+          "density": 1080
         },
         {
           "id": "plastic.ppe-30-percent-gf",
@@ -1842,7 +1946,7 @@
             "he": "PPE 30% GF",
             "en": "PPE 30% GF"
           },
-          "density": 1270
+          "density": 1300
         },
         {
           "id": "plastic.pps",

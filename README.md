@@ -16,7 +16,7 @@ npm run dev
 
 ## Materials data
 
-Densities live in `src/calculator/data/materials.json` — 13 categories and 228
+Densities live in `src/calculator/data/materials.json` — 13 categories and 241
 grades, covering steel, stainless, aluminum, copper, brass, bronze, titanium,
 nickel alloys, magnesium, lead, tungsten, specialty/refractory metals and
 plastics.

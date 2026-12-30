@@ -1171,7 +1171,7 @@
             "he": "C93200 / SAE 660 Bearing Bronze / Rg7",
             "en": "C93200 / SAE 660 Bearing Bronze / Rg7"
           },
-          "density": 8910
+          "density": 8800
         },
         {
           "id": "bronze.c93700-bearing-bronze",
@@ -1179,7 +1179,7 @@
             "he": "C93700 / SAE 64 High Leaded Tin Bronze",
             "en": "C93700 / SAE 64 High Leaded Tin Bronze"
           },
-          "density": 8930
+          "density": 9000
         },
         {
           "id": "bronze.c95400-aluminum-bronze",
@@ -1244,7 +1244,7 @@
             "he": "Gr.2",
             "en": "Gr.2"
           },
-          "density": 4500
+          "density": 4510
         },
         {
           "id": "titanium.gr-3",

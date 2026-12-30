@@ -83,6 +83,9 @@ describe("densities of the approved technical tables", () => {
     ["stainless.17-4-ph", 7800],
     ["stainless.15-5-ph", 7800],
     ["stainless.13-8-mo", 7800],
+    ["bronze.c93200-bearing-bronze-sae-660", 8800],
+    ["bronze.c93700-bearing-bronze", 9000],
+    ["titanium.gr-2", 4510],
     ["titanium.gr-5-ti-6al-4v", 4430],
   ])("%s is %i", (id, density) => {
     expect(byId.get(id)).toBe(density);
